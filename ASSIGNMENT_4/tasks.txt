@@ -1,0 +1,14 @@
+TASK 1
+Immagina di voler fare un regalo o sostenere una causa ambientale con un budget massimo di 20€. Cerca un progetto adatto sul sito e simula una donazione fino alla schermata di pagamento.
+
+TASK 2
+Hai un'idea per un piccolo progetto musicale e vorresti raccogliere 1.000€ per registrare un album. Avvia la procedura per proporre la tua idea sulla piattaforma.
+
+TASK 3
+Prima di donare, vuoi essere sicuro di cosa succede ai tuoi soldi se il progetto non raggiunge l'obiettivo finale. Cerca questa informazione sul sito e, se non la trovi, contatta l'assistenza per chiederlo.
+
+
+
+Domanda utile da fare subito dopo la completion di un task
+    1 difficilissimo, 7 facilissimo
+Da 1 a 7, quanto è stato facile o difficile completare questa attività?

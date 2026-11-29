@@ -1,0 +1,35 @@
+- Se dovessi inserire la tua carta di credito su questo sito cosa ti farebbe esitare o cosa ti darebbe sicurezza?
+
+- C'è stato un momento durante la navigazione in cui ti sei sentito confuso e non sapevi dove cliccare?
+
+- Come descriveresti a un amico l'organizzazione dei contenuti di questo sito?
+
+- C'è qualche parola o pulsante che ti è sembrato ambiguo?
+
+
+
+Questa roba può essere carina da aggiungere anche se effettivamente non so queste domande quanto si possano applicare:
+    sono 10 domande standard a cui rispondere in una scala da 1 (cacca) a 5 (concordo pienamente)
+
+1.   Penso che vorrei utilizzare questo sito frequentemente.
+
+2.   Ho trovato il sito inutilmente complesso.
+
+3.   Ho pensato che il sito fosse facile da usare.
+
+4.   Penso che avrei bisogno del supporto di una persona tecnica per poter usare questo sito.
+
+5.   Ho trovato che le varie funzioni del sito fossero ben integrate.
+
+6.   Ho pensato che ci fosse troppa incoerenza in questo sito.
+
+7.   Immagino che la maggior parte delle persone imparerebbe a usare questo sito molto rapidamente.
+
+8.   Ho trovato il sito molto macchinoso da usare.
+
+9.   Mi sono sentito molto sicuro nell'usare il sito.
+
+10.   Ho avuto bisogno di imparare molte cose prima di poter iniziare a usare questo sito.
+
+
+C'è una formula particolare per determinare il punteggio

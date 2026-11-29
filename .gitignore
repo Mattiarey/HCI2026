@@ -7,3 +7,5 @@
 *.gz
 *.toc
 /out
+/.idea
+.idea/workspace.xml
