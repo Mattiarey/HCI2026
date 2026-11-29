@@ -1,0 +1,26 @@
+Test di usabilità in svendita (?)
+
+FASE 1
+Almeno 4 cavie, ma probabilmente di più dai, è divertente
+Per ogni cavia di re età, competenze digitali, familiarità col crowdfounding, dire se in presenza o da remoto e gli strumenti usati
+
+FASE 2
+definire 3-4 task che gli utenti devono eseguire
+mi raccomando non guidare l'utente, il test serve proprio a capire come risponde
+
+FASE 3
+Farli parlare ad alta voce mentre eseguono i task
+tenere traccia di: tempo impiegato, numero di errori commessi, numero di richieste di aiuto/blocchi incontrati
+                    osservazioni sul comportamento, commenti verbali, espressioni di confusione o frustrazione
+Alla fine del test fare un questionario o un'intervista per i feedback (come diceva a lezione le domande vanno tutte pensate prima e devono essere standard)
+
+FASE 4
+Classifica i problemi in base alla gravità
+Spiegare come risolvere i problemi (ci sono sempre margini di miglioramento)
+Implementare le modifiche
+
+
+BISOGNA PRODURRE
+Relazione in pdf
+Prototipo aggiornato
+Video spiegazione

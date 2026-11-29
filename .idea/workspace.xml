@@ -1,9 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="b37e39cc-43ca-4c36-a8d5-ed1c5d8563e7" name="Changes" comment="Rimessi gli skip-link">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ASSIGNMENT_3/sito/src/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/ASSIGNMENT_3/sito/src/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/appunti.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/css/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/img/img_UniTo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/img/img_affreschi.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/img/img_animali.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/img/img_dxc.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/img/img_flora.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/img/img_intesa.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/img/img_mare.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/img/img_orto.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/img/img_parcogiochi.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/img/img_reply.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/img/img_robotica.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/img/img_storia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/js/cerca.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/js/checkout.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/js/dettaglio-progetto.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/js/lancia-campagna.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/src/cerca.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/src/checkout.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/src/dashboard.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/src/dettaglio-progetto.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/src/funzionamento.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/src/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/src/lancia-campagna.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito/src/partner.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ASSIGNMENT_2/Personas-UserJourney-Prompt/assignment2_gruppoDJ.tex" beforeDir="false" afterPath="$PROJECT_DIR$/ASSIGNMENT_2/Relazione/assignment2_gruppoDJ.tex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/assignment2_gruppoDJ.aux" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/assignment2_gruppoDJ.fdb_latexmk" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/assignment2_gruppoDJ.fls" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/assignment2_gruppoDJ.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/assignment2_gruppoDJ.out" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/assignment2_gruppoDJ.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/ASSIGNMENT_2/Relazione/assignment2_gruppoDJ.pdf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/assignment2_gruppoDJ.synctex.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/assignment2_gruppoDJ.toc" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,6 +61,65 @@
     &quot;accountId&quot;: &quot;e1d9c500-ce3f-47d0-8b9c-b1479f022ed6&quot;
   }
 }</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0016205286976867" />
+      <entry key="MS500" value="1.336415061768785" />
+      <entry key="S2" value="2.285080806004371" />
+      <entry key="S5" value="3.6521010918951116" />
+      <entry key="S10" value="6.3256875220070485" />
+      <entry key="S30" value="15.837310624997981" />
+      <entry key="S60" value="27.106342074936588" />
+      <entry key="M2" value="49.905740942187826" />
+      <entry key="M5" value="101.14127089420035" />
+      <entry key="M10" value="139.56820418774197" />
+      <entry key="M15" value="157.03604290172441" />
+      <entry key="M30" value="177.6332015659475" />
+      <entry key="H1" value="189.30017709478977" />
+      <entry key="H2" value="195.51482083754277" />
+      <entry key="H4" value="198.72278885103822" />
+      <entry key="D1" value="201.44891962884031" />
+      <entry key="W1" value="201.92115383515647" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9608186242700784" />
+      <entry key="MS500" value="1.3251810017056649" />
+      <entry key="S2" value="2.2799298874448266" />
+      <entry key="S5" value="3.6479089775140685" />
+      <entry key="S10" value="6.320938748276208" />
+      <entry key="S30" value="15.833192366517421" />
+      <entry key="S60" value="27.103130077252953" />
+      <entry key="M2" value="49.90305091726049" />
+      <entry key="M5" value="101.13910265939391" />
+      <entry key="M10" value="139.5666627706163" />
+      <entry key="M15" value="157.03486984988515" />
+      <entry key="M30" value="177.63252695805141" />
+      <entry key="H1" value="189.29981433442325" />
+      <entry key="H2" value="195.5146326070876" />
+      <entry key="H4" value="198.72269295853724" />
+      <entry key="D1" value="201.44890339422773" />
+      <entry key="W1" value="201.92115150966617" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6,
   &quot;fromUser&quot;: false
@@ -37,28 +132,39 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;LaTeX.assignment2_gruppoDJ.executor&quot;: &quot;Run&quot;,
-    &quot;LaTeX.assignment3_gruppoDJ.executor&quot;: &quot;Run&quot;,
-    &quot;LaTeX.relazione.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;3&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
+    "LaTeX.assignment2_gruppoDJ.executor": "Run",
+    "LaTeX.assignment3_gruppoDJ.executor": "Run",
+    "LaTeX.relazione.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "git.auto.fetch.suggestion.counter": "3",
+    "ignore.virus.scanning.warn.message": "true",
+    "javascript.preferred.runtime.type.id": "node",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/playm/Desktop/FileVari/progettiGit/HCI2026/ASSIGNMENT_4",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\playm\Desktop\FileVari\progettiGit\HCI2026\ASSIGNMENT_4" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\playm\Desktop\FileVari\progettiGit\HCI2026\ASSIGNMENT_2\Personas-UserJourney-Prompt" />
       <recent name="C:\Users\playm\IdeaProjects\HCI2026\ASSIGNMENT_3\Relazione" />
     </key>
   </component>
@@ -74,8 +180,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
       </set>
     </attachedChunks>
   </component>
@@ -86,6 +191,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1793638160837</updated>
+      <workItem from="1795963521510" duration="1026000" />
     </task>
     <servers />
   </component>
