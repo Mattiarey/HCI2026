@@ -1,11 +1,11 @@
 Test di usabilità in svendita (?)
 
 FASE 1
-Almeno 4 cavie, ma probabilmente di più dai, è divertente
-Per ogni cavia di re età, competenze digitali, familiarità col crowdfunding, dire se in presenza o da remoto e gli strumenti usati
+Almeno 4 cavie, ma probabilmente di più dai, è divertente (confermo)
+Per ogni cavia dire età, competenze digitali, familiarità col crowdfunding, dire se in presenza o da remoto e gli strumenti usati
 
 FASE 2
-definire 3-4 task che gli utenti devono eseguire
+definire almeno 4 task che gli utenti devono eseguire
 mi raccomando non guidare l'utente, il test serve proprio a capire come risponde
 
 FASE 3

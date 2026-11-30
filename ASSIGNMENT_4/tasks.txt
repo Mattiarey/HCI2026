@@ -7,6 +7,11 @@ Hai un'idea per un piccolo progetto musicale e vorresti raccogliere 1.000€ per
 TASK 3
 Prima di donare, vuoi essere sicuro di cosa succede ai tuoi soldi se il progetto non raggiunge l'obiettivo finale. Cerca questa informazione sul sito e, se non la trovi, contatta l'assistenza per chiederlo.
 
+TASK 4
+Tenta di capire come l'università di Torino(UniTo) sia coinvolta nell'iniziativa di crowdfunding 
+
+TASK 5
+Tenta di scoprire quali sono le nostre politiche di privacy e le condizioni d'uso del sito di crowdfunding
 
 
 Domanda utile da fare subito dopo la completion di un task
