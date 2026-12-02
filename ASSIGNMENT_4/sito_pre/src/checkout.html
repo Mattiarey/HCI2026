@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sostieni il Progetto - GINGER Lab</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/checkout.js" defer></script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Salta al contenuto principale</a>
+
+<header>
+    <nav class="navbar" aria-label="Navigazione principale">
+        <a href="index.html" class="logo"><span aria-hidden="true">🌍</span> <span lang="en">GINGER Lab</span></a>
+    </nav>
+</header>
+
+<nav class="breadcrumbs-container" aria-label="Breadcrumb">
+    <a id="backlink-project" href="dettaglio-progetto.html"><span aria-hidden="true">←</span> Torna alla scheda progetto</a>
+</nav>
+
+<main id="main-content" style="max-width:700px;">
+    <div class="card-box">
+        <h1 style="color:var(--dark-blue); font-size:1.8rem; margin-bottom:1.5rem;">Completa la tua Donazione</h1>
+
+        <p aria-live="polite">Stai sostenendo: <strong id="breadcrumb-title"></strong></p>
+
+        <form id="donation-form" onsubmit="handleDonation(event)">
+            <!-- Primo blocco segnalato -->
+            <div class="form-group" id="amount-group" style="display: flex; flex-direction: column; width: 100%; max-width: 100%;">
+                <label for="custom-amount">Seleziona l'Importo</label>
+                <div style="display: flex; gap: 1rem; margin-bottom: 0.5rem; width: 100%; max-width: 100%;">
+                    <button type="button" class="btn-outline amt-btn" onclick="setAmount(10)" aria-controls="custom-amount">10 €</button>
+                    <button type="button" class="btn-outline amt-btn" onclick="setAmount(25)" aria-controls="custom-amount">25 €</button>
+                    <button type="button" class="btn-outline amt-btn" onclick="setAmount(50)" aria-controls="custom-amount">50 €</button>
+                </div>
+                <input autocomplete="off" type="number" id="custom-amount" class="form-control" placeholder="Inserisci importo personalizzato (€)" min="1" required aria-describedby="amount-error" style="width: 100%; max-width: 100%;">
+                <div id="amount-error" class="error-message" role="alert">Inserisci un importo valido superiore a 0€.</div>
+            </div>
+
+            <!-- Secondo blocco segnalato (box informativo) -->
+            <div style="display: flex; align-items: center; background: #f1f5f9; padding: 1rem; border-radius: 6px; margin-bottom: 1.5rem; font-size: 0.88rem; width: 100%; max-width: 100%;">
+                <span aria-hidden="true" style="margin-right: 0.5rem;">🔒</span>
+                <div><strong>Donazione Singola Garantita:</strong> Nessuna commissione nascosta o abbonamento ricorrente automatico.</div>
+            </div>
+
+            <!-- Terzo blocco segnalato -->
+            <div class="form-group" style="display: flex; flex-direction: column; width: 100%; max-width: 100%;">
+                <label for="payment-method">Metodo di Pagamento</label>
+                <select autocomplete="off" class="form-control" id="payment-method" style="width: 100%; max-width: 100%;">
+                    <option value="card">Carta di Credito / Debito (<span lang="en">Visa</span>, <span lang="en">Mastercard</span>)</option>
+                    <option value="satispay"><span lang="en">Satispay</span> / <span lang="en">Bancomat Pay</span></option>
+                    <option value="transfer">Bonifico Bancario Diretto</option>
+                </select>
+            </div>
+
+            <div class="form-group" style="display: flex; align-items: flex-start; gap: 0.75rem; width: 100%; max-width: 100%;">
+                <input type="checkbox" id="tax-receipt" checked style="margin-top: 0.25rem;">
+                <label for="tax-receipt" style="font-weight: normal; font-size: 0.9rem; cursor: pointer; width: 100%; max-width: 100%;">Richiedi ricevuta fiscale valida per la deducibilità delle donazioni (PDF)</label>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%; max-width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top: 1rem;">Conferma e Dona ORA</button>
+        </form>
+    </div>
+</main>
+
+<div class="modal-overlay" id="success-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-text">
+    <div class="modal-content">
+        <div style="font-size:3.5rem; margin-bottom:1rem;" aria-hidden="true">🎉</div>
+        <h2 id="modal-title" style="color:var(--dark-blue); margin-bottom:0.8rem;">Donazione Effettuata con Successo!</h2>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;" id="modal-text">Grazie per aver sostenuto il progetto. Abbiamo inviato il riepilogo e la ricevuta fiscale alla tua email.</p>
+        <div style="display:flex; gap:1rem; justify-content:center;">
+            <a href="dashboard.html" class="btn-primary">Vai alla tua <span lang="en">Dashboard</span></a>
+            <a href="index.html" class="btn-outline">Torna alla <span lang="en">Home</span></a>
+        </div>
+    </div>
+</div>
+
+<footer class="footer-out">
+    <p class="copyright">&copy; 2026 Università degli Studi di Torino - Progetto <span lang="en">HCI</span> (Gruppo DJ)</p>
+</footer>
+</body>
+</html>
