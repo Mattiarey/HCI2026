@@ -1,7 +1,12 @@
 function handleCampaign(event) {
     event.preventDefault();
+
     const title = document.getElementById('p-title').value.trim();
-    const budget = document.getElementById('p-budget').value;
+    const categorySelect = document.getElementById('p-cat');
+    const category = categorySelect.value;
+    const categoryLabel = categorySelect.options[categorySelect.selectedIndex].text;
+    const budget = Number(document.getElementById('p-budget').value);
+
     let isValid = true;
 
     if(!title) {
@@ -14,10 +19,18 @@ function handleCampaign(event) {
     if(!budget || budget < 100) {
         document.getElementById('budget-group').classList.add('error');
         isValid = false;
-    } 
-    else
+    } else 
         document.getElementById('budget-group').classList.remove('error');
 
-    if(isValid)
+    if(isValid) {
+        const draftData = {
+            title,
+            category,
+            categoryLabel,
+            budget
+        };
+
+        sessionStorage.setItem('ginger_mock_draft', JSON.stringify(draftData));
         document.getElementById('draft-modal').classList.add('active');
+    }
 }

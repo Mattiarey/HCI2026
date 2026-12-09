@@ -1,0 +1,19 @@
+MODIFICHE APPORTATE AL SITO
+
+1. Modifica a checkout.html, il pulsante vai alla dashboard dopo aver supportato un progetto era confusionario e non chiaro
+    Adesso, dopo aver supportato un progetto, abbiamo solo il tasto per tornare alla home
+2. Modifica a dashboard.html, i campi che mostravano i dati ed il contenuto della bozza confondevano l'utente che, dopo aver creato una bozza fittizzia della propria campagna
+    vedeva dati di un progetto a lui sconosciuto (il placeholder)
+    il testo che descriveva il progetto, inoltre, era modificabile
+    Adesso se si accede alla propria dashboard non viene mostrato nessun progetto attivo, se si crea una bozza e si preme il tasto "vai alla dashboard", vediamo i dati del progetto appena creato
+3. Modifica a funzionamento.html, la spiegazione del crowdfunding e del sito non era completa
+    Adesso la spiegazione è molto più completa e racconta, prima di tutto, le basi del concetto di crowdfunding, passando poi ad una spiegazione più specifica dei vari possibili percorsi del SITO
+    finendo infine con le FAQ
+4. Modifica a tutte le pagine tranne cerca.html, la barra di ricerca posta fuori contesto dalla pagina può causare molti problemi di comprensione
+    Adesso, la barra di ricerca è presente solo in cerca.html dove effettivamente ha senso la sua presenza
+5. Modifica ai footer di tutte le pagine tranne checkout.html, i pulsanti "Condizioni d'uso" e "Privacy Policy" non portano a nessuna pagina
+    I pulsanti sono stati rimossi essendo stati aggiunti durante la progettazione puramente come placeholder
+6. Modifica agli header di tutte le pagine tranne checkout.html, il pulsante "Come funziona" poteva essere fuorviante o non esplicito
+    Il testo di ogni header è stato modificato inserendo la frase "Istruzioni e Guida" per rendere più chiaro il concetto espresso dalla pagina
+TO DO 
+spiegare la connessione del servizio ad UniTo
