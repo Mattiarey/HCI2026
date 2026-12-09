@@ -5,9 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b37e39cc-43ca-4c36-a8d5-ed1c5d8563e7" name="Changes" comment="Rimessi gli skip-link">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ASSIGNMENT_4/intervista.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ASSIGNMENT_4/intervista.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito_post/img/img_crowdfunding.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ASSIGNMENT_4/modifiche.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ASSIGNMENT_4/modifiche.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ASSIGNMENT_4/relazione/relazione.tex" beforeDir="false" afterPath="$PROJECT_DIR$/ASSIGNMENT_4/relazione/relazione.tex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ASSIGNMENT_4/sito_post/src/dashboard.html" beforeDir="false" afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito_post/src/dashboard.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ASSIGNMENT_4/sito_post/src/funzionamento.html" beforeDir="false" afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito_post/src/funzionamento.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ASSIGNMENT_4/sito_post/src/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito_post/src/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ASSIGNMENT_4/sito_post/src/partner.html" beforeDir="false" afterPath="$PROJECT_DIR$/ASSIGNMENT_4/sito_post/src/partner.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,60 +36,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000051045580098" />
-      <entry key="S5" value="1.0267255347720352" />
-      <entry key="S10" value="1.6502098814528523" />
-      <entry key="S30" value="10.736407781237187" />
-      <entry key="S60" value="25.569132994311126" />
-      <entry key="M2" value="47.00076682535867" />
-      <entry key="M5" value="89.88114860099475" />
-      <entry key="M10" value="168.94501548535203" />
-      <entry key="M15" value="253.77810669180724" />
-      <entry key="M30" value="474.3912152772547" />
-      <entry key="H1" value="736.9200025786724" />
-      <entry key="H2" value="958.6354729350387" />
-      <entry key="H4" value="1122.285644267457" />
-      <entry key="D1" value="1385.2989742500636" />
-      <entry key="W1" value="1466.5332130273105" />
+      <entry key="MS500" value="1.0000028275814243" />
+      <entry key="S2" value="1.0410066017059987" />
+      <entry key="S5" value="1.2787029155798275" />
+      <entry key="S10" value="1.527926519204954" />
+      <entry key="S30" value="1.9436000437205911" />
+      <entry key="S60" value="4.770325437183737" />
+      <entry key="M2" value="17.698421860818605" />
+      <entry key="M5" value="60.0208509715391" />
+      <entry key="M10" value="137.7525762487551" />
+      <entry key="M15" value="221.34674812394564" />
+      <entry key="M30" value="443.0407064109057" />
+      <entry key="H1" value="712.5457137540786" />
+      <entry key="H2" value="943.3247281928835" />
+      <entry key="H4" value="1114.1066178569322" />
+      <entry key="D1" value="1385.1969454693055" />
+      <entry key="W1" value="1468.215107846907" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="4.1972856043048034E-91" />
-      <entry key="S2" value="2.5453184787352992E-23" />
-      <entry key="S5" value="9.168469897097718E-10" />
-      <entry key="S10" value="3.0284353039045883E-5" />
-      <entry key="S30" value="0.033106823901671245" />
-      <entry key="S60" value="0.24086874581903214" />
-      <entry key="M2" value="0.8689397053044391" />
-      <entry key="M5" value="2.432622245136673" />
-      <entry key="M10" value="4.327891286442644" />
-      <entry key="M15" value="6.1686351863889595" />
-      <entry key="M30" value="11.496657283975294" />
-      <entry key="H1" value="18.661578921275982" />
-      <entry key="H2" value="25.090689711826446" />
-      <entry key="H4" value="29.49911683321958" />
-      <entry key="D1" value="33.99534818016158" />
-      <entry key="W1" value="34.85415011323964" />
+      <entry key="MS500" value="4.6436506889687734E-205" />
+      <entry key="S2" value="8.254958338757584E-52" />
+      <entry key="S5" value="3.687108906071951E-21" />
+      <entry key="S10" value="6.07313382824581E-11" />
+      <entry key="S30" value="4.1749284390369356E-4" />
+      <entry key="S60" value="0.027048688334892188" />
+      <entry key="M2" value="0.2911873617319763" />
+      <entry key="M5" value="1.570897416782811" />
+      <entry key="M10" value="3.4778665927828363" />
+      <entry key="M15" value="5.3318771860350855" />
+      <entry key="M30" value="10.688508587273656" />
+      <entry key="H1" value="17.993727884707987" />
+      <entry key="H2" value="24.637632959840737" />
+      <entry key="H4" value="29.23157424498334" />
+      <entry key="D1" value="33.94376603923901" />
+      <entry key="W1" value="34.846590163369385" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.1476240826786913" />
-      <entry key="MS500" value="0.6820739174396773" />
-      <entry key="S2" value="0.9087831045374657" />
-      <entry key="S5" value="0.9889901689543278" />
-      <entry key="S10" value="1.6288405228219118" />
-      <entry key="S30" value="10.74812164588873" />
-      <entry key="S60" value="25.78454098818782" />
-      <entry key="M2" value="47.843642457009196" />
-      <entry key="M5" value="92.29248053545962" />
-      <entry key="M10" value="173.25488481068436" />
-      <entry key="M15" value="259.9298884823633" />
-      <entry key="M30" value="485.8728396688087" />
-      <entry key="H1" value="755.5697942008524" />
-      <entry key="H2" value="983.718380330909" />
-      <entry key="H4" value="1151.7802169756574" />
-      <entry key="D1" value="1419.293444798021" />
-      <entry key="W1" value="1501.3872340506832" />
+      <entry key="MS100" value="0.9075191553171609" />
+      <entry key="MS500" value="0.980781781068227" />
+      <entry key="S2" value="1.0359819856337804" />
+      <entry key="S5" value="1.276262164390303" />
+      <entry key="S10" value="1.5264810482238986" />
+      <entry key="S30" value="1.9431816245677225" />
+      <entry key="S60" value="4.794218249932828" />
+      <entry key="M2" value="17.98072292216342" />
+      <entry key="M5" value="61.57793814416118" />
+      <entry key="M10" value="141.21592947304197" />
+      <entry key="M15" value="226.66403730636105" />
+      <entry key="M30" value="453.71522845194255" />
+      <entry key="H1" value="730.5280709833592" />
+      <entry key="H2" value="967.9547167620482" />
+      <entry key="H4" value="1143.333687890519" />
+      <entry key="D1" value="1419.139834991397" />
+      <entry key="W1" value="1503.0615689174651" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -100,33 +104,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_MARK_IGNORED_FILES_AS_EXCLUDED&quot;: &quot;true&quot;,
-    &quot;LaTeX.assignment2_gruppoDJ.executor&quot;: &quot;Run&quot;,
-    &quot;LaTeX.assignment3_gruppoDJ.executor&quot;: &quot;Run&quot;,
-    &quot;LaTeX.relazione.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;3&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/playm/Desktop/FileVari/progettiGit/HCI2026/ASSIGNMENT_4&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
+    "LaTeX.assignment2_gruppoDJ.executor": "Run",
+    "LaTeX.assignment3_gruppoDJ.executor": "Run",
+    "LaTeX.relazione.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "Merging main",
+    "git.auto.fetch.suggestion.counter": "3",
+    "ignore.virus.scanning.warn.message": "true",
+    "javascript.preferred.runtime.type.id": "node",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/playm/Desktop/FileVari/progettiGit/HCI2026/ASSIGNMENT_4",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\playm\Desktop\FileVari\progettiGit\HCI2026\ASSIGNMENT_4" />
@@ -162,7 +166,7 @@
       <workItem from="1795963521510" duration="1026000" />
       <workItem from="1796238244371" duration="30000" />
       <workItem from="1796765187794" duration="4597000" />
-      <workItem from="1796832657132" duration="4573000" />
+      <workItem from="1796832657132" duration="4968000" />
     </task>
     <servers />
   </component>
