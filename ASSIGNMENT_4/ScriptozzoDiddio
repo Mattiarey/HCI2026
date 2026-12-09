@@ -1,0 +1,49 @@
+Introduzione
+VISIVO: Inquadratura su Mattia + schermata della homepage del sito.
+Parlato:
+    In questo video presentiamo il percorso di valutazione dell'usabilità e del conseguente redesign dell'usabilità del nostro sito GINGER Lab, il nostro sito prototipo per fare crowdfunding realizzato da noi del gruppo DJ, ossia il mio compagno Luca Ughetto ed io Mattia Rey.
+    Attraverso i dati raccolti e le registrazioni delle sessioni di test analizzeremo le metriche emerse e come ci hanno fatto modificare l'interfaccia.
+
+Rigore metodologico
+VISIVO: Compaiono a schermo i parametri del campione (Tabella 1: 6 partecipanti, età 15–60 anni, competenze digitali, familiarità con il dominio, dispositivi) e l'elenco sintetico dei 5 task.
+Parlato:
+    Per garantire la validità dei risultati ed impedire il bias di compiacenza abbiamo fatto le interviste rigorosamente in sordina. Ovviamente immagino che per colpa di questo bias i risultati siano stati un minimo sporcati in quanto i protagonisti di queste interviste sono stati amici e parenti, che conoscono bene il nostro ruolo nello sviluppo di questo sito e in alcuni casi è possibile che siano stati troppo buoni però sinceramente è anche possibile che in altri casi siano stati troppo cattivi, chi lo sa. Nel dubbio noi abbiamo fatto del nostro meglio per preservare la purezza dei test.
+
+    Abbiamo adottato il protocollo think aloud, chiedendo ai partecipanti di dire a voce alta quel che stavano pensando in quel momento. Ad esempio: "visto che voglio sostenere  ..." (in montaggio metto la clip di berto).
+    Questa scelta ci ha permesso di confermare ogni nostro dubbio sul comportamento dell'utente in ogni momento: proprio perché era l'utente stesso a comunicare quello che pensava, i suoi dubbi e le sue aspettative. Rendendo superflua la scala di difficoltà di cui parliamo nella relazione.
+
+    Il campione che abbiamo usato sono 6 persone differenti per età (basti pensare che si va dai 15 ai 60 anni), livello di compatibilità con l'informatica e di familiarità con l'argomento delle raccolte fondi online. Inoltre abbiamo anche fatto usare gli utenti dispositivi differenti per andare sul sito.
+
+    Agli utenti sono stati sottoposti 5 task formulati come scenari d'uso realistici e esposti in modo colloquiale.
+
+
+Raccolta e analisi dei dati
+VISIVO: Tabella dei punteggi SUS con la media 77,5 e la mediana 76,25 evidenziate, affiancate al confronto con il benchmark 68 e al punteggio di Learnability
+Parlato:
+    Al termine dei task abbiamo aggiunto alle informazioni prese osservandoli mentre eseguivano li eseguivano le informazioni ricavate dalle loro risposte ad un breve Q&A di 4 domande aperte seguito subito dopo dal questionario standard SUS, ossia system usability scale.
+
+    Il prototipo ha ottenuto un punteggio SUS medio di 77.5 su 100, che non è affatto male considerando che il benchmark internazionale è a 68/100
+
+    Scomponendo il questionario nelle sue due sottodimesioni la learnability ha avuto un ottimo risultato di 95.8/100 dimostrando che il sito è molto intuitivo da usare. Sarà anche che è microscopico però
+    Il punteggio complessivo è stato invece frenato da due fattori: la bassa frequenza d'uso prevista all'item 1, che è normale per una piattaforma di crowdfunding occasionale, e le criticità riscontrate sulla grafica per smartphone in quanto avendo scritto i tag di stile direttamente nei componenti html essi se ne fregavano altamente delle specifiche per farli adattare a schermi più stretti scritti nel file CSS.
+
+    Inoltre i link mancati dentro alle scritte privacy policy e condizioni d'uso hanno creato molta più frustrazione di quello che ci aspettavamo. (inserire clip di Fra arrabbiata)
+
+Prima vs. Dopo
+VISIVO: Schermo diviso a metà (Prima a sinistra / Dopo a destra) con registrazione dello schermo in movimento per ciascuna modifica
+Parlato:
+    A partire dall'analisi critica delle osservazioni e delle risposte aperte abbiamo classificato i problemi riscontrati secondo la scala di severità di Nielsen, proprio come nella prima relazione. Quindi una scala da 0 a 4, dove 0 non è un problema e 4 è un problema critico.
+    Il primo problema critico era proprio il layout che veniva mostrato da smartphone. Come dicevamo prima la presenza di stili inline impediva l'adattamento ai viewport stretti compromettendo la leggibilità di header, hero section, dashboard e footer. Nel redesign abbiamo "semplicemente" ripulito gli stili inline il che ha permesso al tutto di funzionare come dovrebbe
+
+    Un altro problema grave, di severità 3, associato alla visibilità dello stato del sistema si verificava quando l'utente veniva reindirizzato alla dashboard popolata con dati placeholder di un progetto sconosciuto fatto da una persona sconoscita (clip di qualcuno che si lamenta di Diego Parini). Abbiamo aggiustato rendendo la pagina coerente con le azione dell'utente. Quindi all'accesso diretto la dashboard non mostra progetti attivi fittizi, mentre inviando una bozza e selezionando "Vai alla dashboard" vengono visualizzati dinamicamente i dati reali appena inseriti
+
+    Terzo problema, sempre grave. Praticamente nel footer erano presenti dei tasti che dovevano portare alla sezione privacy e alla sezione condizioni d'uso, ma siccome è un sito prototipo non le avevamo implementate, quindi gli utenti li cliccavano e rimanevano confusi. Abbiamo risolto rimuovendo direttamente i link, per evitare aspettative disattese
+
+    Il quarto problema rilevato è di severità 2, quindi è un problema minore. È legato al fatto che la barra di ricerca, usata solamente per trovare i progetti, era visibile in tutte le pagine del sito. Quindi è capitato che sia stata usata, con insuccesso anche per fare altre cose, creando confusione e bloccando un utente. Per risolvere questo problema abbiamo rimosso la funzione di ricerca da tutto il sito, fatta eccezione per la pagina cerca.html
+
+Chiusura
+VISIVO: Inquadratura finale del relatore con la schermata del prototipo aggiornato sullo sfondo o sulla pancia se siamo fighi.
+Quindi questo processo iterativo di intervista in sordina e redesign ha permesso di superare i limiti di noi sviluppatori , risolvendo le principali problematiche di navigazione, feedback e adattabilità per mobile emerse.
+L'analisi dettagliata dei dati, le tabelle e la documentazione sono visibili nella relazione.
+Grazie per l'attenzione
+(clip di Manu? che apre la dashboard e scoppiamo a ridere)
