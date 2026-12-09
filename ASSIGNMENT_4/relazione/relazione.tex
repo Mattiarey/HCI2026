@@ -1,7 +1,6 @@
 \documentclass[11pt, a4paper]{article}
 
 
-
 % Pacchetti per la codifica e la lingua
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -10,6 +9,9 @@
 \usepackage{array}
 \usepackage{titlesec}
 \usepackage{anyfontsize}
+\usepackage{float}
+\usepackage{eurosym}
+
 
 \fontsize{10.5pt}{12.5pt}\selectfont
 
@@ -43,58 +45,136 @@
 
     \maketitle
     \newpage
-\section{Descrizione dei soggetti e metodologia del test}
-    Per fare questa analisi nel modo migliore possibile siamo riusciti a intervistare sei persone di fasce di età differenti con competenze digitali differenti e anche con una familiarità sull'argomento che fluttua da bassa ad alta.
-
-    Una cosa che è emersa dai test è che in realtà la differenza di età e di competenze digitali, almeno in questo sito prototipo molto semplice, non ha portato i più ``anziani'' a performare peggio dei giovani, anzi direi che in alcuni dei casi hanno navigato meglio usando i tool a loro disposizione (search bar, filtri per la ricerca e header).
 
 
+    \section{Descrizione dei soggetti e metodologia del test}
+    Per fare questa analisi per ottenere un campione rappresentativo siamo riusciti a intervistare sei persone di fasce di età differenti con competenze digitali differenti, su dispositivi differenti e anche con una familiarità sull'argomento che fluttua da bassa ad alta.
 
-\begin{table}[htbp]
-  \centering
-  \caption{Caratteristiche demografiche e competenze dei partecipanti.}
-  \label{tab:partecipanti}
-  \renewcommand{\arraystretch}{1.25}
-  \begin{tabular}{@{} c l l @{}}
-    \toprule
-    \textbf{Età} & \textbf{Competenze digitali} & \textbf{Familiarità con l'argomento} \\
-    \midrule
-    21 & Alte        & Media \\
-    21 & Alte        & Alta  \\
-    21 & Alte        & Alta  \\
-    15 & Medie       & Bassa \\
-    60 & Medie       & Media \\
-    51 & Medio-basse & Media \\
-    \bottomrule
-  \end{tabular}
-\end{table}
+    Una cosa che è emersa dai test è che in realtà la differenza di età e di competenze digitali, almeno in questo sito prototipo molto semplice, non ha portato i più ``anziani'' a performare peggio dei giovani, al contrario, in diversi casi hanno navigato con maggiore efficacia sfruttando gli strumenti di ricerca e navigazione a loro disposizione (search bar, filtri per la ricerca e header).
 
+
+
+    \begin{table}[htbp]
+        \centering
+        \caption{Caratteristiche demografiche e competenze dei partecipanti.}
+        \label{tab:partecipanti}
+        \renewcommand{\arraystretch}{1.25}
+        \begin{tabular}{@{} c l l @{}}
+            \toprule
+            \textbf{Età} & \textbf{Competenze digitali} & \textbf{Familiarità con l'argomento} \\
+            \midrule
+            21           & Alte                         & Media                                \\
+            21           & Alte                         & Alta                                 \\
+            21           & Alte                         & Alta                                 \\
+            15           & Medie                        & Bassa                                \\
+            60           & Medie                        & Media                                \\
+            51           & Medio-basse                  & Media                                \\
+            \bottomrule
+        \end{tabular}
+    \end{table}
 
     \paragraph{Task usati}
     Abbiamo selezionato un totale di cinque \textit{task} pensati con l'idea di far esplorare il più possibile il sito e di toccare tutte le pagine almeno una volta per esporre al meglio tutti i problemi possibili.
 
-    Inoltre visto che il sito non è molto grande ne abbiamo inseriti alcuni anche per vedere come gli utenti si trovato a interagire con \texttt{header} e \texttt{footer}.
+    Inoltre visto che il sito non è molto grande ne abbiamo inseriti alcuni anche per vedere come gli utenti si trovano a interagire con \texttt{header} e \texttt{footer}.
 
     Questa è la lista dei task che abbiamo fatto compiere agli utenti:
     \begin{enumerate}
         \item Immagina di voler fare un regalo o sostenere una causa ambientale con un budget massimo di 20€. Cerca un progetto adatto sul sito e simula una donazione fino alla schermata di pagamento.
         \item Hai un'idea per un piccolo progetto musicale e vorresti raccogliere 1.000€ per registrare un album. Avvia la procedura per proporre la tua idea sulla piattaforma.
         \item Prima di donare, vuoi essere sicuro di cosa succede ai tuoi soldi se il progetto non raggiunge l'obiettivo finale. Cerca questa informazione sul sito e, se non la trovi, contatta l'assistenza per chiederlo.
-        \item Tenta di capire come l'università di Torino sia coinvolta nell'iniziativa di crowdfunding
-        \item Tenta di scoprire quali sono le nostre politiche di privacy e le condizioni d'uso del sito di crowdfunding
+        \item Tenta di capire come l'Università di Torino sia coinvolta nell'iniziativa di crowdfunding.
+        \item Tenta di scoprire quali sono le nostre politiche di privacy e le condizioni d'uso del sito di crowdfunding.
     \end{enumerate}
 
     Come da prassi abbiamo cercato di scrivere questi task il più possibile in un linguaggio umano e colloquiale: abbiamo evitato dei comandi secchi in favore di frasi in cui in teoria l'utente poteva immedesimarsi.
 
-    Abbiamo provato anche a fare questa domanda dopo ogni \textit{task}: ``Da 1 a 7, quanto è stato facile o difficile completare questa attività?'' (dove 1 rappresentava ``difficilissimo'' e 7 era ``facilissimo'') Però dopo un paio di interviste abbiamo smesso di farla in quanto, in realtà, dal comportamento emerso durante i task era chiara quella che sarebbe stata la risposta.
+    Abbiamo provato anche a fare questa domanda dopo ogni \textit{task}: ``Da 1 a 7, quanto è stato facile o difficile completare questa attività?'' (dove 1 rappresentava ``difficilissimo'' e 7 era ``facilissimo'') Però dopo un paio di interviste abbiamo smesso di farla perché, in realtà, dal comportamento emerso durante i task era chiara quella che sarebbe stata la risposta: anche grazie al protocollo \texttt{think aloud} i partecipanti esprimevano già a parole la difficoltà percepita durante l'azione, rendendo la scala numerica ridondante e poco fluida per l'intervista
 
 
+    \section{Analisi}
+    Finita la fase di analisi con i \textit{task} abbiamo fatto quattro domande a risposta aperta e le 10 domande di \textit{system usability scale} (SUS) dove ci si aspettava una risposta da uno (per niente d'accordo) a cinque (completamente d'accordo).
 
-\section{Problemi riscontrati durante l'analisi}
+    \paragraph{Domande aperte}
+    Anche queste domande sono state scritte con un tono più umano, per lo stesso motivo di prima; e sono le seguenti:
+    \begin{itemize}
+        \item Se dovessi inserire la tua carta di credito su questo sito cosa ti farebbe esitare o cosa ti darebbe sicurezza?
+        \item C'è stato un momento durante la navigazione in cui ti sei sentito confuso e non sapevi dove cliccare?
+        \item Come descriveresti a un amico l'organizzazione dei contenuti di questo sito?
+        \item C'è qualche parola o pulsante che ti è sembrato ambiguo?
+    \end{itemize}
+    Abbiamo notato che la risposta a queste domande molte volte era già quella che ci si poteva aspettare guardando l'utente interagire con il sito ma, troviamo che siano state molto importanti per confermare quelle che altrimenti erano solo supposizioni di chi dirigeva il test.
 
-    \paragraph{Performance per singolo utente e task}
-    
-    
-\section{Soluzioni adottate}    
+    \paragraph{Domande di system usability scale}
+    Questa parte del questionario è stata altrettanto utile in quanto ci ha permesso di dare una valutazione vera e propria al lavoro svolto e di valutare anche concetti come la \textit{learnability} e l'\textit{usability} che altrimenti erano difficili da notare.
 
+
+    Si riportano di seguito i dieci item standard somministrati ai partecipanti:
+
+    \begin{enumerate}
+        \item Penso che vorrei utilizzare questo sito frequentemente.
+        \item Ho trovato il sito inutilmente complesso.
+        \item Ho pensato che il sito fosse facile da usare.
+        \item Penso che avrei bisogno del supporto di una persona tecnica per poter usare questo sito.
+        \item Ho trovato che le varie funzioni del sito fossero ben integrate.
+        \item Ho pensato che ci fosse troppa incoerenza in questo sito.
+        \item Immagino che la maggior parte delle persone imparerebbe a usare questo sito molto rapidamente.
+        \item Ho trovato il sito molto macchinoso da usare.
+        \item Mi sono sentito molto sicuro nell'usare il sito.
+        \item Ho avuto bisogno di imparare molte cose prima di poter iniziare a usare questo sito.
+    \end{enumerate}
+    Hanno portato a questi risultati che, secondo la letteratura, supera di gran lunga la media internazionale di 68 e posiziona il nostro prototipo in fascia \textbf{buona}.
+
+    \begin{table}[H]
+        \centering
+        \caption{Risposte al questionario SUS (D1--D10) e punteggio finale per partecipante.}
+        \label{tab:risultati_sus}
+        \renewcommand{\arraystretch}{1.25}
+        \setlength{\tabcolsep}{4.5pt}
+        \begin{tabular}{@{} c c c c c c c c c c | c @{}}
+            \toprule
+            \textbf{D1} & \textbf{D2} & \textbf{D3} & \textbf{D4} & \textbf{D5} & \textbf{D6} & \textbf{D7} & \textbf{D8} & \textbf{D9} & \textbf{D10} & \textbf{SUS} \\
+            \midrule
+            1           & 1           & 4           & 1           & 3           & 2           & 4           & 2           & 5           & 1            & 75,0         \\
+            1           & 2           & 3           & 1           & 4           & 1           & 4           & 4           & 4           & 1            & 67,5         \\
+            2           & 1           & 3           & 2           & 5           & 2           & 4           & 2           & 5           & 1            & 77,5         \\
+            2           & 1           & 4           & 1           & 1           & 1           & 4           & 3           & 4           & 2            & 67,5         \\
+            3           & 1           & 4           & 1           & 5           & 1           & 5           & 1           & 3           & 1            & 87,5         \\
+            3           & 1           & 5           & 1           & 4           & 1           & 5           & 1           & 4           & 1            & 90,0         \\
+            \bottomrule
+        \end{tabular}
+    \end{table}
+
+    Analizzando i risultati è subito visibile che la \textit{learnability} del sito è ottima (in quanto, nelle domande predisposte, ha raggiunto quasi il valore massimo).
+    Il punteggio finale è stato frenato specialmente dalla bassa frequenza d'uso prevista (che per un sito di raccolte fondi può anche avere senso) e dai problemi riscontrati con il mobile.
+
+    Come si può notare, facendo la media dei valori calcolati per ogni utente il punteggio finale è di $77,5$.
+
+
+    Possiamo notare che il punteggio degli utenti è molto eterogeneo e abbiamo notato che dipende molto anche dal dispositivo usato per navigare sul sito.
+    Infatti questa analisi è stata eseguita su una varietà di dispositivi differenti: computer fisso, computer portatile, tablet in verticale e in orizzontale, iPhone.
+
+    Queste sono informazioni importanti e calzanti in quanto i punteggi più bassi sono stati riscontrati con gli utenti che hanno usato il sito con il loro iPhone perché in quel caso il sito non rispondeva bene e molti contenuti risultavano fuori dai bordi della pagina.
+
+    Questo problema invece non si è presentato ad esempio quando i task sono stati eseguiti sul tablet tenuto in verticale il che mostra dei problemi con il \texttt{viewport} e il \texttt{CSS} per il layout responsive.
+
+    \paragraph{Problemi riscontrati}
+    Questa analisi, come già dimostrato sopra, ci è stata molto utile per determinare dei grossi problemi di usabilità che ai nostri occhi da programmatori erano sfuggiti.
+    Di seguito la lista dei problemi riscontrati e la loro gravità, classificata con la scala di severità della prima relazione.
+
+    \begin{itemize}
+        \item \textbf{[Severità 4 -- Problema critico] Layout non adattivo su dispositivi mobili:} da telefono la grafica risultava completamente sballata, compromettendo la leggibilità e rendendo di fatto difficile completare i flussi principali da smartphone.
+
+        \item \textbf{[Severità 3 -- Problema grave] Mancanza di feedback e dati placeholder nella dashboard:} trattandosi di un prototipo, nella pagina dashboard erano stati inseriti dati fittizi anziché quelli appena digitati dall'utente. Il reindirizzamento verso valori all'apparenza casuali, privo di riferimenti alle operazioni appena eseguite, ha violato la visibilità dello stato del sistema suscitando forte confusione.
+
+        \item \textbf{[Severità 3 -- Problema grave] Collegamenti a \texttt{privacy policy} e \texttt{condizioni d'uso} non funzionanti:} i rispettivi tasti riportano soltanto all'inizio della pagina invece di aprire le informative, disorientando l'utente e generando molta frustrazione.
+
+        \item \textbf{[Severità 2 -- Problema minore] Presenza della barra di ricerca in sezioni non pertinenti:} l'elemento di ricerca compariva anche in punti del sito in cui non aveva alcuna utilità funzionale, creando rumore visivo e confusione sulle azioni disponibili.
+
+        \item \textbf{[Severità 1 -- Problema cosmetico] Etichetta poco chiara nell'header:} il tasto ``come funziona'' è risultato eccessivamente vago rispetto al contenuto effettivamente mostrato all'utente.
+    \end{itemize}
+
+
+    \section{Soluzioni adottate}
+    Scrivi qui Lucone
 \end{document}
