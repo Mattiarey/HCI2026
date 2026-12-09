@@ -31,37 +31,50 @@
 
 <main id="main-content">
     <div class="main-box">
-        <h1 style="color:var(--dark-blue); font-size:2.2rem; margin-bottom:0.8rem;">Enti e Istituzioni Partner</h1>
-        <p style="color:var(--text-muted);">Lavoriamo con università, istituti di credito e fondazioni per co-finanziare i progetti della comunità.</p>
+        <h1 style="color:var(--dark-blue); font-size:2.2rem; margin-bottom:0.8rem; margin-top: 0.3rem;">Enti e Istituzioni Partner</h1>
+        <p style="color:var(--text-muted);">Lavoriamo con università, istituti di credito e partner tecnologici per sostenere i progetti della comunità, con un legame diretto e quotidiano con l'Università degli Studi di Torino.</p>
     </div>
 
-    <!-- Griglia Partner con Tutti i Link Cliccabili -->
-    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem;">
-
-        <a href="https://www.unito.it" class="partner-box" style="text-decoration: none; color: inherit; transition: transform 0.2s; display: flex; flex-direction: column; height: 100%; padding: 1rem; box-sizing: border-box;">
-            <div style="font-size: 2.5rem; margin-bottom: 0.5rem; transform: translateY(8px);">
-                <img src="../img/img_UniTo.png" alt="Logo Università degli Studi di Torino" style="width: 50%; height: auto; border-radius: 10px;">
+    <div class="card-box" style="margin-bottom: 2.5rem; border-left: 5px solid var(--dark-blue); display: grid; grid-template-columns: 220px 1fr; gap: 2rem; align-items: center;">
+        <a href="https://www.unito.it" class="partner-box" style="text-decoration: none; color: inherit; transition: transform 0.2s; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;  box-sizing: border-box; margin: 0;">
+            <div style="margin-bottom: 0.8rem; display: flex; justify-content: center;">    
+                <img src="../img/img_UniTo.png" alt="Logo Università degli Studi di Torino" style="width: 100%; width: auto; height: auto; border-radius: 10px;">
             </div>
             <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: auto; margin-bottom: 0;">Visita sito ufficiale <span aria-hidden="true">↗</span></p>
         </a>
 
-        <a href="https://www.intesasanpaolo.com/" class="partner-box" style="text-decoration: none; color: inherit; transition: transform 0.2s; display: flex; flex-direction: column; height: 100%; padding: 1rem; box-sizing: border-box;">
+        <div>
+            <h2 style="color:var(--dark-blue); margin-top: 0; margin-bottom: 0.6rem; font-size: 1.35rem;">Università degli Studi di Torino: il nostro presidio accademico sul territorio</h2>
+            <p style="color:var(--text-muted); margin-bottom: 1rem;">Più di un semplice patrocinio: <strong style="color:var(--text-dark);">UniTo</strong> è il cuore scientifico e territoriale di <span lang="en">GINGER Lab</span>. Attraverso uno <em>Sportello di Validazione dell'Impatto Civico</em> attivato con dipartimenti e gruppi di ricerca, l'ateneo affianca le campagne in tre modi concreti:</p>
+            <ul style="margin: 0; padding-left: 1.2rem; line-height: 1.7; color: var(--text-muted); font-size: 0.95rem;">
+                <li><strong style="color:var(--text-dark);">Bollino di Fattibilità Sociale e Ambientale:</strong> team interdisciplinari di studenti tirocinanti e ricercatori analizzano i preventivi e gli obiettivi dichiarati prima della pubblicazione, aiutando i progettisti a rendere i budget più realistici e leggibili.</li>
+                <li><strong style="color:var(--text-dark);">Cliniche di Narrazione e Trasparenza:</strong> laboratori dedicati supportano chi propone una campagna nel trasformare idee tecniche o iniziative locali in schede chiare, accessibili e verificabili dai sostenitori.</li>
+                <li><strong style="color:var(--text-dark);">Osservatorio Territoriale Post-Raccolta:</strong> a campagna conclusa, l'ateneo raccoglie indicatori qualitativi e quantitativi sull'effettiva ricaduta sul quartiere o sull'ambiente, così chi ha donato può vedere come ha inciso il progetto.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Sezione Altri Partner -->
+    <h2 style="color:var(--dark-blue); font-size:1.35rem; margin-bottom:1.2rem;">Gli altri partner della rete</h2>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;">
+
+        <a href="https://www.intesasanpaolo.com/" class="partner-box" style="text-decoration: none; color: inherit; transition: transform 0.2s; display: flex; flex-direction: column; height: 100%; padding: 1.2rem; box-sizing: border-box;">
+            <div style="font-size: 2.5rem; margin-bottom: 0.5rem; transform: translateY(10px);">
+                <img src="../img/img_intesa.png" alt="Logo Banca Intesa Sanpaolo" style="width: 65%; height: auto; border-radius: 10px;">
+            </div>
+            <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: auto; margin-bottom: 0;">Visita sito ufficiale <span aria-hidden="true">↗</span></p>
+        </a>
+
+        <a href="https://www.reply.com/it" class="partner-box" style="text-decoration: none; color: inherit; transition: transform 0.2s; display: flex; flex-direction: column; height: 100%; padding: 1.2rem; box-sizing: border-box;">
             <div style="font-size: 2.5rem; margin-bottom: 0.5rem; transform: translateY(14px);">
-                <img src="../img/img_intesa.png" alt="Logo Banca Intesa Sanpaolo" style="width: 70%; height: auto; border-radius: 10px;">
+                <img src="../img/img_reply.png" alt="Logo Reply" style="width: 80%; height: auto; border-radius: 10px;">
             </div>
             <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: auto; margin-bottom: 0;">Visita sito ufficiale <span aria-hidden="true">↗</span></p>
         </a>
 
-        <a href="https://www.reply.com/it" class="partner-box" style="text-decoration: none; color: inherit; transition: transform 0.2s; display: flex; flex-direction: column; height: 100%; padding: 1rem; box-sizing: border-box;">
-            <div style="font-size: 2.5rem; margin-bottom: 0.5rem; transform: translateY(17px);">
-                <img src="../img/img_reply.png" alt="Logo Reply" style="width: 90%; height: auto; border-radius: 10px;">
-            </div>
-            <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: auto; margin-bottom: 0;">Visita sito ufficiale <span aria-hidden="true">↗</span></p>
-        </a>
-
-        <a href="https://dxc.com/it" class="partner-box" style="text-decoration: none; color: inherit; transition: transform 0.2s; display: flex; flex-direction: column; height: 100%; padding: 1rem; box-sizing: border-box;">
-            <div style="font-size: 2.5rem; margin-bottom: 0.5rem; transform: translateY(33px);">
-                <img src="../img/img_dxc.png" alt="Logo DXC" style="width: 100%; height: 100%; border-radius: 10px;">
+        <a href="https://dxc.com/it" class="partner-box" style="text-decoration: none; color: inherit; transition: transform 0.2s; display: flex; flex-direction: column; height: 100%; padding: 1.2rem; box-sizing: border-box;">
+            <div style="font-size: 2.5rem; margin-bottom: 0.5rem; transform: translateY(24px);">
+                <img src="../img/img_dxc.png" alt="Logo DXC" style="width: 85%; height: auto; border-radius: 10px;">
             </div>
             <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: auto; margin-bottom: 0;">Visita sito ufficiale <span aria-hidden="true">↗</span></p>
         </a>

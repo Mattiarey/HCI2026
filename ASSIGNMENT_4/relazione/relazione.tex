@@ -88,13 +88,32 @@
 
     Abbiamo provato anche a fare questa domanda dopo ogni \textit{task}: ``Da 1 a 7, quanto è stato facile o difficile completare questa attività?'' (dove 1 rappresentava ``difficilissimo'' e 7 era ``facilissimo'') Però dopo un paio di interviste abbiamo smesso di farla in quanto, in realtà, dal comportamento emerso durante i task era chiara quella che sarebbe stata la risposta.
 
-
-
 \section{Problemi riscontrati durante l'analisi}
+    Questa è la lista dei problemi riscontrati durante l'analisi:
+    \begin{enumerate}
+        \item Il pulsante "Vai alla dashboard" che veniva proposto dopo aver donato del denaro per supportare una campagna è confusionario e non porta alcun beneficio
+        \item La pagina "dashboard.html" contenente un account di mockup chiamato "Diego Parini" rende molto confusi gli utenti e non chiarisce bene il proprio scopo
+        \item La descrizione in "funzionamento.html" non è chiara e non spiega, per chi non lo consoce, il concetto di crowdfunding
+        \item La barra di ricerca posta in alto a sinistra nella barra di navigazione è visualizzata in quasi tutte le pagine, anche quelle che non riguardano proprio la ricerca di campagne
+        \item Tutti i footer delle pagine tranne quello in checkout.html contengono le voci "Condizioni d'uso" e "Privacy Policy", le quali però non indirizzano a nessuna pagina inerente
+        \item Il pulsante "come funziona" posto in alto a destra nella barra di ricerca non è chiaro, di conseguenza non aiuta degli utenti in difficoltà a trovare risposte a dubbi
+        \item Il ruolo dell'università di Torino (UniTo) all'interno dell'iniziativa è quasi sconosciuto e l'immagine presente nella homePage è inutile, anzi quasi confusionaria.
+    \end{enumerate}
 
     \paragraph{Performance per singolo utente e task}
     
     
-\section{Soluzioni adottate}    
+\section{Soluzioni adottate}  
+    Questa è la lista delle soluzioni adottate dopo aver analizzato i problemi emersi durante l'analisi
+    \begin{enumerate}
+        \item Dopo aver supportato un progetto, abbiamo solo il tasto per tornare alla home
+        \item Se si accede alla propria dashboard non viene mostrato nessun progetto attivo, se si crea una bozza e si preme il tasto "vai alla dashboard" però, vedremo i dati del progetto appena creato
+        \item La spiegazione è molto più completa e racconta, prima di tutto, le basi del concetto di crowdfunding, passando poi ad una spiegazione più specifica dei vari possibili percorsi del sito finendo infine con le FAQ
+        \item La barra di ricerca è presente solo in cerca.html dove effettivamente ha senso la sua presenza
+        \item I pulsanti sono stati rimossi essendo stati aggiunti durante la progettazione puramente come placeholder
+        \item Il testo di ogni header è stato modificato inserendo la frase "Istruzioni e Guida" per rendere più chiaro il concetto espresso dalla pagina
+        \item La pagina principale non ha più un immagine sconosciuta e confusionaria del logo di UniTo, mentre nella pagina dei partner abbiamo una spiegazione chiara del ruolo dell'università di Torino nel ruolo di supporto per ginger lab
+    \end{enumerate}
+    
 
 \end{document}
