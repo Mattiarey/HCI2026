@@ -55,24 +55,27 @@
 
 
 
-    \begin{table}[htbp]
-        \centering
-        \caption{Caratteristiche demografiche e competenze dei partecipanti.}
-        \label{tab:partecipanti}
-        \renewcommand{\arraystretch}{1.25}
-        \begin{tabular}{@{} c l l @{}}
-            \toprule
-            \textbf{Età} & \textbf{Competenze digitali} & \textbf{Familiarità con l'argomento} \\
-            \midrule
-            21           & Alte                         & Media                                \\
-            21           & Alte                         & Alta                                 \\
-            21           & Alte                         & Alta                                 \\
-            15           & Medie                        & Bassa                                \\
-            60           & Medie                        & Media                                \\
-            51           & Medio-basse                  & Media                                \\
-            \bottomrule
-        \end{tabular}
-    \end{table}
+
+\begin{table}[H]
+    \centering
+    \caption{Caratteristiche demografiche, competenze e dispositivo dei partecipanti.}
+    \label{tab:partecipanti}
+    \renewcommand{\arraystretch}{1.25}
+    \setlength{\tabcolsep}{5pt}
+    \begin{tabular}{@{} c c l l l @{}}
+        \toprule
+        \textbf{ID} & \textbf{Età} & \textbf{Competenze digitali} & \textbf{Familiarità} & \textbf{Dispositivo} \\
+        \midrule
+        P1 & 21 & Alte        & Media & Tablet (orizzontale) \\
+        P2 & 21 & Alte        & Alta  & iPhone \\
+        P3 & 21 & Alte        & Alta  & PC portatile \\
+        P4 & 15 & Medie       & Bassa & iPhone \\
+        P5 & 60 & Medie       & Media & PC fisso \\
+        P6 & 51 & Medio-basse & Media & Tablet (orizzontale) \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
 
     \paragraph{Task usati}
     Abbiamo selezionato un totale di cinque \textit{task} pensati con l'idea di far esplorare il più possibile il sito e di toccare tutte le pagine almeno una volta per esporre al meglio tutti i problemi possibili.
@@ -126,25 +129,29 @@
     \end{enumerate}
     Hanno portato a questi risultati che, secondo la letteratura, supera di gran lunga la media internazionale di 68 e posiziona il nostro prototipo in fascia \textbf{buona}.
 
-    \begin{table}[H]
-        \centering
-        \caption{Risposte al questionario SUS (D1--D10) e punteggio finale per partecipante.}
-        \label{tab:risultati_sus}
-        \renewcommand{\arraystretch}{1.25}
-        \setlength{\tabcolsep}{4.5pt}
-        \begin{tabular}{@{} c c c c c c c c c c | c @{}}
-            \toprule
-            \textbf{D1} & \textbf{D2} & \textbf{D3} & \textbf{D4} & \textbf{D5} & \textbf{D6} & \textbf{D7} & \textbf{D8} & \textbf{D9} & \textbf{D10} & \textbf{SUS} \\
-            \midrule
-            1           & 1           & 4           & 1           & 3           & 2           & 4           & 2           & 5           & 1            & 75,0         \\
-            1           & 2           & 3           & 1           & 4           & 1           & 4           & 4           & 4           & 1            & 67,5         \\
-            2           & 1           & 3           & 2           & 5           & 2           & 4           & 2           & 5           & 1            & 77,5         \\
-            2           & 1           & 4           & 1           & 1           & 1           & 4           & 3           & 4           & 2            & 67,5         \\
-            3           & 1           & 4           & 1           & 5           & 1           & 5           & 1           & 3           & 1            & 87,5         \\
-            3           & 1           & 5           & 1           & 4           & 1           & 5           & 1           & 4           & 1            & 90,0         \\
-            \bottomrule
-        \end{tabular}
-    \end{table}
+
+\begin{table}[H]
+    \centering
+    \caption{Risposte al questionario SUS (D1--D10) e punteggio finale per partecipante.}
+    \label{tab:risultati_sus}
+    \renewcommand{\arraystretch}{1.25}
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{@{} c c c c c c c c c c c | c @{}}
+        \toprule
+        \textbf{ID} & \textbf{D1} & \textbf{D2} & \textbf{D3} & \textbf{D4} & \textbf{D5} & \textbf{D6} & \textbf{D7} & \textbf{D8} & \textbf{D9} & \textbf{D10} & \textbf{SUS} \\
+        \midrule
+        P1 & 1 & 1 & 4 & 1 & 3 & 2 & 4 & 2 & 5 & 1 & 75,0 \\
+        P2 & 1 & 2 & 3 & 1 & 4 & 1 & 4 & 4 & 4 & 1 & 67,5 \\
+        P3 & 2 & 1 & 3 & 2 & 5 & 2 & 4 & 2 & 5 & 1 & 77,5 \\
+        P4 & 2 & 1 & 4 & 1 & 1 & 1 & 4 & 3 & 4 & 2 & 67,5 \\
+        P5 & 3 & 1 & 4 & 1 & 5 & 1 & 5 & 1 & 3 & 1 & 87,5 \\
+        P6 & 3 & 1 & 5 & 1 & 4 & 1 & 5 & 1 & 4 & 1 & 90,0 \\
+        \midrule
+        \multicolumn{11}{@{}l}{\textbf{Media complessiva}} & \textbf{77,5} \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
 
     Analizzando i risultati è subito visibile che la \textit{learnability} del sito è ottima (in quanto, nelle domande predisposte, ha raggiunto quasi il valore massimo).
     Il punteggio finale è stato frenato specialmente dalla bassa frequenza d'uso prevista (che per un sito di raccolte fondi può anche avere senso) e dai problemi riscontrati con il mobile.
