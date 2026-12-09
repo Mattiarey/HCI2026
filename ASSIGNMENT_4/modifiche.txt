@@ -17,3 +17,5 @@ MODIFICHE APPORTATE AL SITO
     Il testo di ogni header è stato modificato inserendo la frase "Istruzioni e Guida" per rendere più chiaro il concetto espresso dalla pagina
 TO DO 
 spiegare la connessione del servizio ad UniTo
+problema accessibilità dashboard.html
+problema accessibilità funzionamento.html
