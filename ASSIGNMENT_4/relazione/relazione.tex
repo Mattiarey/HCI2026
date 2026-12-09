@@ -1,0 +1,100 @@
+\documentclass[11pt, a4paper]{article}
+
+
+
+% Pacchetti per la codifica e la lingua
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[italian]{babel}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{anyfontsize}
+
+\fontsize{10.5pt}{12.5pt}\selectfont
+
+% Pacchetti per layout e margini
+\usepackage{geometry}
+\geometry{a4paper, top=2.5cm, bottom=2.5cm, left=2.5cm, right=2.5cm}
+
+\titleformat{\paragraph}[block]
+{\normalfont\normalsize\bfseries}
+{}{0pt}{}
+
+\titlespacing*{\paragraph}
+{0pt}{3.25ex plus 1ex minus .2ex}{1ex}
+
+% Pacchetti per tabelle migliorate e grafica
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+
+% Dati del documento
+\title{\textbf{Relazione Finale}}
+\author{
+    \textbf{Gruppo: DJ} \\
+    Ughetto Luca (1145888) \\
+    Rey Mattia (1143424) \\
+}
+\date{\today}
+
+\begin{document}
+
+    \maketitle
+    \newpage
+\section{Descrizione dei soggetti e metodologia del test}
+    Per fare questa analisi nel modo migliore possibile siamo riusciti a intervistare sei persone di fasce di età differenti con competenze digitali differenti e anche con una familiarità sull'argomento che fluttua da bassa ad alta.
+
+    Una cosa che è emersa dai test è che in realtà la differenza di età e di competenze digitali, almeno in questo sito prototipo molto semplice, non ha portato i più ``anziani'' a performare peggio dei giovani, anzi direi che in alcuni dei casi hanno navigato meglio usando i tool a loro disposizione (search bar, filtri per la ricerca e header).
+
+
+
+\begin{table}[htbp]
+  \centering
+  \caption{Caratteristiche demografiche e competenze dei partecipanti.}
+  \label{tab:partecipanti}
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{@{} c l l @{}}
+    \toprule
+    \textbf{Età} & \textbf{Competenze digitali} & \textbf{Familiarità con l'argomento} \\
+    \midrule
+    21 & Alte        & Media \\
+    21 & Alte        & Alta  \\
+    21 & Alte        & Alta  \\
+    15 & Medie       & Bassa \\
+    60 & Medie       & Media \\
+    51 & Medio-basse & Media \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+
+    \paragraph{Task usati}
+    Abbiamo selezionato un totale di cinque \textit{task} pensati con l'idea di far esplorare il più possibile il sito e di toccare tutte le pagine almeno una volta per esporre al meglio tutti i problemi possibili.
+
+    Inoltre visto che il sito non è molto grande ne abbiamo inseriti alcuni anche per vedere come gli utenti si trovato a interagire con \texttt{header} e \texttt{footer}.
+
+    Questa è la lista dei task che abbiamo fatto compiere agli utenti:
+    \begin{enumerate}
+        \item Immagina di voler fare un regalo o sostenere una causa ambientale con un budget massimo di 20€. Cerca un progetto adatto sul sito e simula una donazione fino alla schermata di pagamento.
+        \item Hai un'idea per un piccolo progetto musicale e vorresti raccogliere 1.000€ per registrare un album. Avvia la procedura per proporre la tua idea sulla piattaforma.
+        \item Prima di donare, vuoi essere sicuro di cosa succede ai tuoi soldi se il progetto non raggiunge l'obiettivo finale. Cerca questa informazione sul sito e, se non la trovi, contatta l'assistenza per chiederlo.
+        \item Tenta di capire come l'università di Torino sia coinvolta nell'iniziativa di crowdfunding
+        \item Tenta di scoprire quali sono le nostre politiche di privacy e le condizioni d'uso del sito di crowdfunding
+    \end{enumerate}
+
+    Come da prassi abbiamo cercato di scrivere questi task il più possibile in un linguaggio umano e colloquiale: abbiamo evitato dei comandi secchi in favore di frasi in cui in teoria l'utente poteva immedesimarsi.
+
+    Abbiamo provato anche a fare questa domanda dopo ogni \textit{task}: ``Da 1 a 7, quanto è stato facile o difficile completare questa attività?'' (dove 1 rappresentava ``difficilissimo'' e 7 era ``facilissimo'') Però dopo un paio di interviste abbiamo smesso di farla in quanto, in realtà, dal comportamento emerso durante i task era chiara quella che sarebbe stata la risposta.
+
+
+
+\section{Problemi riscontrati durante l'analisi}
+
+    \paragraph{Performance per singolo utente e task}
+    
+    
+\section{Soluzioni adottate}    
+
+\end{document}
